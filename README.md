@@ -1,3 +1,5 @@
+⚠️ **This repo has now been deprecated in favour of the [pvnet-inference-app blend implementation](https://github.com/openclimatefix/pvnet-inference-app/tree/main/apps/blend)
+
 # UK PV Forecast Blend
 
 This app is for blending forecast together
